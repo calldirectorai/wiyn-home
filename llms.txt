@@ -18,6 +18,7 @@ Led by Rodrigue Dossouvi (Germantown, Maryland), a phone systems consultant with
 - [Copper phone line changes](https://whatsinyournetwork.com/services/copper-line-replacement/): we find what is plugged into a small office's copper phone lines and work with the phone provider on the switch. Covered in the Network Assessment.
 - [Office phone system upgrade](https://whatsinyournetwork.com/services/phone-system-upgrade/): we identify the phone system, map the numbers and write the list to take to the phone provider. Covered in the Network Assessment.
 - [Microsoft Teams calling and business phone service](https://whatsinyournetwork.com/services/teams-calling/): Teams calling (Direct Routing or carrier connected to Teams), cloud phone systems, session border controllers, number moves, 911 addresses, retiring old phone systems.
+- [RingCentral setup and management](https://whatsinyournetwork.com/services/ringcentral/): RingCentral set up, numbers moved, 911 addresses, call routing and ongoing management for small offices.
 - [Phone system quote](https://whatsinyournetwork.com/quote/): tell us your current provider, users, phones and contract end date; a plain-English quote within one business day.
 - [All services](https://whatsinyournetwork.com/services/)
 
